@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Starbucks - Home</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <style>
+        :root {
+            --bs-success: #b85c38;
+            --bs-success-rgb: 184, 92, 56;
+            --coffee-dark: #35251f;
+            --coffee-cream: #fff8ef;
+            --coffee-peach: #f1dfcf;
+        }
+        body { background: var(--coffee-cream); color: var(--coffee-dark); }
+        .navbar { background: #fffaf4 !important; border-bottom: 3px solid #d9a47f; }
+        .navbar-brand { color: #8f432b !important; letter-spacing: 1px; }
+        .nav-link { color: var(--coffee-dark); margin-left: .6rem; }
+        .nav-link:hover, .nav-link.active { color: #b85c38 !important; }
+        .bg-success { background: linear-gradient(120deg, #6d3829, #b85c38) !important; }
+        .text-success { color: #a64f32 !important; }
+        .btn-success { background-color: #a64f32; border-color: #a64f32; }
+        .btn-success:hover { background-color: #713722; border-color: #713722; }
+        .btn-light { color: #713722; background: #fff1e3; border: 0; }
+        .btn-light:hover { background: #f2d7c0; color: #54291e; }
+        .bg-body-tertiary { background-color: #f3e5d7 !important; }
+        .bg-dark { background-color: #35251f !important; }
+        .card { border: 0; border-radius: 1.1rem; overflow: hidden; background: #fffdf9; transition: transform .2s ease, box-shadow .2s ease; }
+        .card:hover { transform: translateY(-6px); box-shadow: 0 1rem 2rem rgba(53,37,31,.13) !important; }
+        .card-img-top { height: 220px; object-fit: cover; }
+        img.rounded, img.rounded.shadow { border-radius: 1.25rem !important; }
+        h1, h2, h3, h4 { letter-spacing: -.4px; }
+        footer, .container-fluid.bg-dark { background: #35251f !important; }
+        .container-fluid.bg-success { background: linear-gradient(120deg, #6d3829, #b85c38) !important; }
+        @media (max-width: 576px) { .display-3 { font-size: 2.5rem; } }
+    </style>
+
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+
+        <div class="container">
+
+            <a class="navbar-brand text-success fw-bold fs-3" href="index.html">
+                Starbucks
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold" href="about.html">About Us</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <div class="container-fluid bg-success text-white py-5">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 py-5">
+
+                    <h1 class="display-3 fw-bold">
+                        Starbucks Coffee
+                    </h1>
+
+                    <h3 class="mt-3">
+                        A little comfort in every cup.
+                    </h3>
+
+                    <p class="lead mt-3">
+                        From smooth espresso to refreshing favorites, find a drink
+                        that makes your everyday moments feel special.
+                    </p>
+
+                    <a href="#promotions" class="btn btn-light btn-lg mt-3">
+                        Explore More
+                    </a>
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800"
+                    class="img-fluid rounded shadow"
+                    alt="Coffee">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Promotional Section -->
+    <div class="container py-5" id="promotions">
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold text-success">
+                Coffeehouse Favorites
+            </h2>
+
+            <p class="text-secondary">
+                Discover drinks and moments made special for you.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- First Card -->
+            <div class="col-md-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+                    class="card-img-top" alt="Coffee drink">
+
+                    <div class="card-body text-center">
+
+                        <h4 class="card-title text-success">
+                            Delicious Coffee
+                        </h4>
+
+                        <p class="card-text">
+                            Enjoy the rich taste of coffee prepared
+                            with quality ingredients.
+                        </p>
+
+                        <a href="about.html" class="btn btn-success">
+                            Learn More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Second Card -->
+            <div class="col-md-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600"
+                    class="card-img-top" alt="Coffee cup">
+
+                    <div class="card-body text-center">
+
+                        <h4 class="card-title text-success">
+                            A Cozy Coffee Break
+                        </h4>
+
+                        <p class="card-text">
+                            Make your everyday moments memorable
+                            with your favorite Starbucks drink.
+                        </p>
+
+                        <a href="about.html" class="btn btn-success">
+                            Discover More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Third Card -->
+            <div class="col-md-4">
+
+                <div class="card h-100 shadow-sm">
+
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600"
+                    class="card-img-top" alt="Fresh coffee">
+
+                    <div class="card-body text-center">
+
+                        <h4 class="card-title text-success">
+                            Freshly Made
+                        </h4>
+
+                        <p class="card-text">
+                            Every cup brings a wonderful coffee experience.
+                        </p>
+
+                        <a href="about.html" class="btn btn-success">
+                            Read More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Promotional Banner -->
+    <div class="container-fluid bg-body-tertiary py-5">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800"
+                    class="img-fluid rounded"
+                    alt="Coffee preparation">
+
+                </div>
+
+                <div class="col-lg-6 p-4">
+
+                    <h2 class="fw-bold text-success">
+                        Take a Moment for Yourself
+                    </h2>
+
+                    <p class="lead">
+                        Life is better with a cup of coffee.
+                        Take a moment, relax, and enjoy your favorite drink.
+                    </p>
+
+                    <a href="about.html" class="btn btn-success">
+                        About Starbucks
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <div class="container-fluid bg-dark text-white py-4">
+
+        <div class="container text-center">
+
+            <h3 class="fw-bold">Starbucks</h3>
+
+            <p>A warmer cup. A brighter moment.</p>
+
+            <a href="index.html" class="text-white me-3">
+                Home
+            </a>
+
+            <a href="about.html" class="text-white">
+                About Us
+            </a>
+
+            <hr>
+
+            <p class="mb-0">
+                &copy; 2026 Starbucks. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
